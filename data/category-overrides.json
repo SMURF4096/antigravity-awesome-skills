@@ -537,6 +537,7 @@
     "bagit-payload-oxum-audit": "data-engineering",
     "bagit-tagmanifest-coverage-audit": "data-engineering",
     "bamboohr-automation": "human-resources",
+    "bambu-studio-preflight": "embedded-systems",
     "bangla-humanizer": "writing",
     "base": "database",
     "basecamp-automation": "project-management",
@@ -806,6 +807,9 @@
     "c4-component": "architecture",
     "c4-container": "architecture",
     "c4-context": "architecture",
+    "cad-implicit-modeling": "3d-modeling",
+    "cad-linear-static-review": "3d-modeling",
+    "cad-orthographic-drawing": "3d-modeling",
     "cal-com-automation": "productivity",
     "calc": "spreadsheet-processing",
     "calendly-automation": "productivity",
@@ -1337,6 +1341,7 @@
     "eas-simulator": "mobile",
     "eas-update-insights": "mobile",
     "eas-workflows": "devops",
+    "easyeda-standard-revision": "embedded-systems",
     "ebitengine-game": "game-development",
     "ebpf-observability": "reliability",
     "ecl-harness-engineer": "agent-tooling",
@@ -1575,6 +1580,12 @@
     "free-design-resources": "graphic-design",
     "free-tier-strategy": "business",
     "free-tool-strategy": "marketing",
+    "freecad-enclosure": "3d-modeling",
+    "freecad-headless-variants": "3d-modeling",
+    "freecad-mcp-inspection": "3d-modeling",
+    "freecad-partdesign": "3d-modeling",
+    "freecad-sketch-from-image": "3d-modeling",
+    "freecad-spur-gear": "3d-modeling",
     "freshdesk-automation": "customer-support",
     "freshservice-automation": "operations",
     "frontend-api-integration-patterns": "frontend",
@@ -1598,6 +1609,8 @@
     "fsi-compliance-checker": "privacy-compliance",
     "full-output-enforcement": "agent-tooling",
     "full-stack-orchestration-full-stack-feature": "development",
+    "fusion-parametric-build": "3d-modeling",
+    "fusion-wcs-orientation": "3d-modeling",
     "fxmacrodata": "finance",
     "game-ai": "game-development",
     "game-art": "game-development",
@@ -2102,6 +2115,9 @@
     "keyword-roi-calculator": "seo",
     "keyword-share-estimator": "seo",
     "keyword-suggestion-tool": "seo",
+    "kicad-board-review": "embedded-systems",
+    "kicad-emsim": "embedded-systems",
+    "kicad-pcb-workflow": "embedded-systems",
     "kimi-delegate": "agent-orchestration",
     "kinetic-typography": "animation",
     "klaviyo-automation": "marketing",
@@ -2700,6 +2716,7 @@
     "options-flow-analyzer": "finance",
     "oral-health-analyzer": "health",
     "orca-replay": "agent-evaluation",
+    "orcaslicer-profile-review": "embedded-systems",
     "orchestrate": "agent-orchestration",
     "orchestrate-batch-refactor": "code-quality",
     "organic-growth-forecast-tool": "seo",
@@ -2757,6 +2774,8 @@
     "paywall-upgrade-cro": "conversion-optimization",
     "pc-games": "game-development",
     "pc-parts-sold-prices": "lifestyle",
+    "pcb-part-selection": "embedded-systems",
+    "pcba-release-audit": "embedded-systems",
     "pci-compliance": "privacy-compliance",
     "pci-dss-compliance": "privacy-compliance",
     "pdf-conversion-router": "document-processing",
@@ -2940,6 +2959,7 @@
     "prototype-fast": "game-development",
     "provecheck": "testing",
     "proxyverge-mcp": "api-integration",
+    "prusaslicer-tuner": "embedded-systems",
     "public-relations": "marketing",
     "publora-social-posting": "social-media",
     "pubmed-database": "research",
@@ -3139,6 +3159,7 @@
     "roblox-studio-workflow": "game-development",
     "roblox-ui": "game-development",
     "robot-framework-skill": "test-automation",
+    "robot-model-audit": "embedded-systems",
     "robots-txt-creator": "seo",
     "robots-txt-validator": "seo",
     "roguelike": "game-development",
@@ -3288,6 +3309,7 @@
     "sendblue-api": "api-integration",
     "sendblue-cli": "communication",
     "sendblue-notify": "communication",
+    "sendcutsend-preflight": "3d-modeling",
     "sendgrid-automation": "marketing",
     "senior-architect": "architecture",
     "senior-frontend": "frontend",
@@ -3448,6 +3470,7 @@
     "software-architecture": "architecture",
     "solidity-security": "application-security",
     "solidping": "reliability",
+    "solidworks-assembly-check": "3d-modeling",
     "soloknuckle": "code-quality",
     "sop-company-wiki": "knowledge-management",
     "sops-encryption": "identity-access",
@@ -3558,6 +3581,7 @@
     "svg-animation": "animation",
     "swaprail": "blockchain",
     "swarm-it": "agent-orchestration",
+    "swdraw-engineering-drawing": "3d-modeling",
     "swift": "programming-languages",
     "swift-concurrency-expert": "programming-languages",
     "swiftui-expert-skill": "mobile",
@@ -6994,6 +7018,11 @@
       "composio",
       "rube"
     ],
+    "bambu-studio-preflight": [
+      "3mf",
+      "bambu-studio",
+      "stl"
+    ],
     "base": [
       "firebird",
       "hsqldb",
@@ -7632,6 +7661,18 @@
     "c-pro": [
       "c",
       "posix"
+    ],
+    "cad-implicit-modeling": [
+      "stl",
+      "text-to-cad"
+    ],
+    "cad-linear-static-review": [
+      "calculix",
+      "text-to-cad"
+    ],
+    "cad-orthographic-drawing": [
+      "pdf",
+      "text-to-cad"
     ],
     "cal-com-automation": [
       "cal-com",
@@ -8866,6 +8907,9 @@
     "eas-workflows": [
       "expo"
     ],
+    "easyeda-standard-revision": [
+      "easyeda-standard"
+    ],
     "ebitengine-game": [
       "ebitengine",
       "go"
@@ -9499,6 +9543,27 @@
       "threejs",
       "webgl"
     ],
+    "freecad-enclosure": [
+      "freecad"
+    ],
+    "freecad-headless-variants": [
+      "freecad",
+      "python",
+      "step"
+    ],
+    "freecad-mcp-inspection": [
+      "freecad",
+      "mcp"
+    ],
+    "freecad-partdesign": [
+      "freecad"
+    ],
+    "freecad-sketch-from-image": [
+      "freecad"
+    ],
+    "freecad-spur-gear": [
+      "freecad"
+    ],
     "freshdesk-automation": [
       "composio",
       "freshdesk",
@@ -9561,6 +9626,14 @@
     ],
     "fsi-compliance-checker": [
       "pci-dss"
+    ],
+    "fusion-parametric-build": [
+      "autodesk-fusion",
+      "python",
+      "step"
+    ],
+    "fusion-wcs-orientation": [
+      "autodesk-fusion"
     ],
     "fxmacrodata": [
       "fxmacrodata"
@@ -10841,6 +10914,18 @@
     ],
     "keepmacawake": [
       "macos"
+    ],
+    "kicad-board-review": [
+      "kicad"
+    ],
+    "kicad-emsim": [
+      "gerber",
+      "gerber2ems",
+      "kicad",
+      "openems"
+    ],
+    "kicad-pcb-workflow": [
+      "kicad"
     ],
     "kimi-delegate": [
       "kimi"
@@ -12578,6 +12663,10 @@
     "orca-replay": [
       "orca-replay"
     ],
+    "orcaslicer-profile-review": [
+      "json",
+      "orcaslicer"
+    ],
     "os-scripting": [
       "bash",
       "linux",
@@ -12731,6 +12820,13 @@
     "pc-parts-sold-prices": [
       "ebay",
       "pcprice-watch"
+    ],
+    "pcb-part-selection": [
+      "kicad"
+    ],
+    "pcba-release-audit": [
+      "csv",
+      "gerber"
     ],
     "pci-compliance": [
       "pci-dss"
@@ -13190,6 +13286,10 @@
     "proxyverge-mcp": [
       "mcp",
       "proxyverge"
+    ],
+    "prusaslicer-tuner": [
+      "ini",
+      "prusaslicer"
     ],
     "publora-social-posting": [
       "bluesky",
@@ -13768,6 +13868,11 @@
       "selenium",
       "testmu-ai"
     ],
+    "robot-model-audit": [
+      "mjcf",
+      "mujoco",
+      "urdf"
+    ],
     "robots-txt-creator": [
       "robots-txt"
     ],
@@ -14228,6 +14333,11 @@
       "imessage",
       "sendblue"
     ],
+    "sendcutsend-preflight": [
+      "dxf",
+      "sendcutsend",
+      "step"
+    ],
     "sendgrid-automation": [
       "composio",
       "rube",
@@ -14632,6 +14742,11 @@
       "postgresql",
       "solidping"
     ],
+    "solidworks-assembly-check": [
+      "solidworks",
+      "step",
+      "windows"
+    ],
     "soloknuckle": [
       "soloknuckle"
     ],
@@ -15003,6 +15118,10 @@
       "git",
       "python",
       "swarm-it"
+    ],
+    "swdraw-engineering-drawing": [
+      "pdf",
+      "solidworks"
     ],
     "swift": [
       "swift"
