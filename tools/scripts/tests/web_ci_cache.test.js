@@ -73,7 +73,7 @@ try {
     assert(task.inputs.includes('apps/web-app/**'), 'ignored generated public bytes must be inputs');
     assert(task.inputs.includes('tools/lib/**'));
     assert(!task.inputs.includes('docs/**'));
-    for(const input of ['docs/users/**','docs/examples/workflows/mcp-contract/**','docs/contributors/content-aliases.json'])assert(task.inputs.includes(input));
+    for(const input of ['docs/users/**','docs/examples/workflows/mcp-contract/**','docs/contributors/content-aliases.json','docs/contributors/catalog-groups.json'])assert(task.inputs.includes(input));
     assert(task.env.includes('VITE_*'));
     assert(task.env.includes('CI'));
     assert(task.env.includes('NODE_OPTIONS'));

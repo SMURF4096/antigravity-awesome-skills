@@ -265,3 +265,7 @@ Check the installed hf download options. Specify the repository, exact filename 
 
 - Imported upstream skill; verify credentials, permissions, and safety boundaries before execution.
 - Does not replace environment-specific validation, testing, or maintainer review.
+
+## Compatibility
+
+This procedure also covers `hugging-face-cli`. Check the installed hf version and command help before using version-specific options. Review any installer separately before execution. Preserve local edits when previewing skill updates.

@@ -44,3 +44,7 @@ Read [the detailed guide](references/detailed-guide.md) before executing this sk
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+## Compatibility
+
+This procedure also covers `fp-react`. Decode external data before putting it into state. Check unmount and stale-response behavior before adopting the hook examples.

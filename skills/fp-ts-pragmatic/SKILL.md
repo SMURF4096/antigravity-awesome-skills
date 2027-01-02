@@ -109,3 +109,7 @@ const getUser = (id: string): TE.TaskEither<Error, User> =>
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+## Compatibility
+
+This procedure also covers `fp-pragmatic`. Benchmark hot paths on the actual runtime. Compare a reduction with a chain that allocates intermediate arrays using representative inputs.

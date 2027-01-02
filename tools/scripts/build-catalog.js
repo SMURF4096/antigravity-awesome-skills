@@ -711,11 +711,18 @@ function renderCatalogMarkdown(catalog) {
   lines.push(`Total skills: ${catalog.total}`);
   lines.push("");
 
+  const groups = require("../../docs/contributors/catalog-groups.json");
+  const ids = new Set(catalog.skills.map((skill) => skill.id));
+  const members = new Set(Object.entries(groups)
+    .filter(([primary]) => ids.has(primary))
+    .flatMap(([, children]) => children));
+  const entries = catalog.skills.filter((skill) => !members.has(skill.id));
+  lines.push(`Browse ${entries.length} entries. Grouped IDs remain individually installable.`, "");
   const categories = Array.from(
-    new Set(catalog.skills.map((skill) => skill.category)),
+    new Set(entries.map((skill) => skill.category)),
   ).sort();
   for (const category of categories) {
-    const grouped = catalog.skills.filter(
+    const grouped = entries.filter(
       (skill) => skill.category === category,
     );
     lines.push(`## ${category} (${grouped.length})`);
@@ -724,7 +731,10 @@ function renderCatalogMarkdown(catalog) {
     lines.push("| --- | --- | --- | --- | --- | --- | --- |");
 
     for (const skill of grouped) {
-      const description = escapeMarkdownTableCell(truncate(skill.description, 160));
+      const related = (groups[skill.id] ?? []).filter((id) => ids.has(id));
+      const links = related.map((id) => `[\`${id}\`](skills/${id}/SKILL.md)`);
+      const description = escapeMarkdownTableCell(truncate(skill.description, 160))
+        + (links.length ? `<br>Included IDs — ${links.join(", ")}` : "");
       const technologies = escapeMarkdownTableCell((skill.technologies ?? [])
         .map((id) => catalog.technologyLabels[id]).join(", "));
       const tags = escapeMarkdownTableCell(skill.tags.join(", "));

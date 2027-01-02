@@ -28,6 +28,10 @@ Without shell access, look for the matching IDs in the host's available skills o
 
 Keep the brief, measurements and preview decisions consistent across stages. Use specialists for technical details. Check new or modified meshes with the `qa` role before delivery. Skip launching Blender for purely informational questions.
 
+## Art direction
+
+Use the [art direction index](references/art-direction.md) for styles, moods, genres and worlds. Read just the matching card. The router resolves the same IDs offline from this bundle when a separate specialist is absent. For example, try `python3 "$SKILL_DIR/scripts/route.py" --find noir`. Treat upstream reading links as optional.
+
 ## Choose a working mode
 
 - **Live session**. When Blender MCP is available, list the objects and compare them with the expected scene. Save a copy before editing because the bridge executes Python. Confirm changes with a fresh inventory and viewport capture. See [troubleshooting](references/troubleshooting.md) for setup and connection issues.

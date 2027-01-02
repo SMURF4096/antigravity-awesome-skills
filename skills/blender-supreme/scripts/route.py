@@ -96,6 +96,17 @@ def inventory(args):
                 index.setdefault(name, []).append((priority, source, path))
             except (OSError, RuntimeError):
                 continue
+    # Local specialists take precedence. Bundled art cards work offline even
+    # when only blender-supreme is installed. They are data, never executed.
+    for path in sorted((HERE / 'references' / 'art-direction').glob('blender-*.md')):
+        name = path.stem
+        if not ID.fullmatch(name) or name in index or name == 'blender-supreme':
+            continue
+        if args.find:
+            header = path.read_text(encoding='utf-8').split('\n---', 1)[0]
+            if args.find.casefold() not in (name + ' ' + header).casefold():
+                continue
+        index[name] = [(sys.maxsize, 'builtin', path)]
     return index
 
 
@@ -145,7 +156,7 @@ def main():
         if options:
             for _, source, path in (options if args.all else options[:1]):
                 if path not in emitted:
-                    print(path.parent.name, source, path, sep='\t')
+                    print(path.stem if source == 'builtin' else path.parent.name, source, path, sep='\t')
                     emitted.add(path)
             continue
         if args.github:

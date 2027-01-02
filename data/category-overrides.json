@@ -19,6 +19,7 @@
     "a1lane-social-publishing": "social-media",
     "a2a": "graphic-design",
     "a2a-card-lint": "ai-agents",
+    "a2a-task-lifecycle-review": "ai-agents",
     "a4a": "api-integration",
     "a7s-analytics": "analytics",
     "aas-compose-stack": "skill-authoring",
@@ -43,6 +44,7 @@
     "acp-feed-lint": "ecommerce",
     "active-directory-attacks": "security",
     "activecampaign-automation": "marketing",
+    "activitypub-delivery-audit": "social-media",
     "ad-campaign-analyzer": "analytics",
     "ad-creative": "marketing",
     "ad-creative-video": "video",
@@ -59,6 +61,7 @@
     "affectui": "frontend",
     "affiliate-program-launch": "marketing",
     "after-effects": "animation",
+    "agent-client-turn-audit": "agent-tooling",
     "agent-creator": "ai-agents",
     "agent-evals": "agent-evaluation",
     "agent-evaluation": "agent-evaluation",
@@ -84,6 +87,7 @@
     "agent-reels": "video",
     "agent-self-scheduling": "automation",
     "agent-skill-guard": "security",
+    "agent-skill-portability-matrix": "skill-authoring",
     "agent-skill-security-audit": "security",
     "agent-squad": "agent-orchestration",
     "agent-storefront-lint": "ecommerce",
@@ -96,6 +100,7 @@
     "agentic-test-audit": "testing",
     "agentic-verify": "testing",
     "agentmail": "api-integration",
+    "agentmail-event-deduplication": "automation",
     "agentphone": "ai-agents",
     "agentpulse-office-mcp": "document-processing",
     "agents-generator": "agent-tooling",
@@ -173,6 +178,7 @@
     "airtable-automation": "database",
     "aiseotracker": "seo",
     "akf-trust-metadata": "privacy-compliance",
+    "akoma-ntoso-reference-audit": "legal",
     "alerting-oncall": "reliability",
     "alex": "project-management",
     "algolia-search": "frontend",
@@ -286,11 +292,13 @@
     "approval-bound-record-change": "architecture",
     "approved-job-receipt": "backend",
     "appstream-desktop-launchable-audit": "desktop",
+    "arcgis-layer-selection": "geospatial",
     "architect-review": "architecture",
     "architecture": "architecture",
     "architecture-decision-records": "architecture",
     "architecture-diagram-svg": "architecture",
     "architecture-patterns": "architecture",
+    "architecture-quality-scenarios": "architecture",
     "architecture-review": "architecture",
     "arcmira-find-quotes": "research",
     "argocd-gitops": "devops",
@@ -735,6 +743,8 @@
     "bowmark": "web-scraping",
     "box-automation": "productivity",
     "boxfor-deploy": "devops",
+    "bpmn-gateway-token-review": "business",
+    "bpmn-style-rule-review": "business",
     "brain-to-docs": "documentation",
     "brainstorming": "product",
     "brand-growth-system-builder": "marketing",
@@ -785,6 +795,7 @@
     "build-design": "frontend",
     "build-ui": "frontend",
     "building-native-ui": "mobile",
+    "buildpack-detection-review": "devops",
     "bulletmind": "knowledge-management",
     "bullmq-specialist": "backend",
     "bumblebee": "application-security",
@@ -827,6 +838,7 @@
     "carbonmark-carbon-retirement": "blockchain",
     "card-based-design": "design",
     "card-game": "game-development",
+    "carddav-conflict-review": "productivity",
     "career-ops": "career-jobs",
     "cargurus-used-car-listings": "market-research",
     "carrier-relationship-management": "supply-chain",
@@ -911,10 +923,12 @@
     "close-automation": "sales",
     "closed-loop-delivery": "development",
     "cloud-architect": "cloud",
+    "cloud-cost-tag-coverage": "cloud",
     "cloud-devops": "cloud",
     "cloud-iam-deep": "security",
     "cloud-k8s": "security",
     "cloud-penetration-testing": "security",
+    "cloudevents-replay-audit": "backend",
     "cloudflare-pages": "devops",
     "cloudflare-r2": "cloud",
     "cloudflare-security-audit": "application-security",
@@ -969,6 +983,7 @@
     "codex-review": "code-quality",
     "codex-subagent": "agent-orchestration",
     "cohesivity": "cloud",
+    "cohort-retention-maturity": "analytics",
     "cold-email": "sales",
     "color-blocking": "design",
     "color-motion": "animation",
@@ -1012,6 +1027,7 @@
     "conductor-validator": "project-management",
     "confluence-automation": "knowledge-management",
     "connection-auth-rules": "api-integration",
+    "consent-receipt-timeline": "privacy-compliance",
     "constant-time-analysis": "application-security",
     "constraint-driven-development": "agent-tooling",
     "container-hardening": "security",
@@ -1074,6 +1090,8 @@
     "cred-omega": "identity-access",
     "credit-cycle-analysis": "accounting",
     "crewai": "agent-orchestration",
+    "critical-path-float-review": "project-management",
+    "crm-duplicate-survivorship": "sales",
     "cro": "conversion-optimization",
     "cron-doctor": "automation",
     "cross-border-landed-cost-2026": "supply-chain",
@@ -1093,6 +1111,7 @@
     "crossframe-suite": "productivity",
     "crossframe-teach": "education",
     "crypto-bd-agent": "ai-agents",
+    "csaf-product-reference-audit": "security-operations",
     "csharp": "programming-languages",
     "csharp-pro": "programming-languages",
     "css-custom-property-invalid-values": "frontend",
@@ -1121,6 +1140,7 @@
     "daily-gift": "lifestyle",
     "daily-news-report": "research",
     "dali-short-address-commissioner": "embedded-systems",
+    "dap-request-correlation": "developer-tools",
     "dark-mode": "design",
     "dark-money": "lifestyle",
     "darkmoon-pentest": "security",
@@ -1128,6 +1148,7 @@
     "dart": "programming-languages",
     "dashboard-design": "design",
     "dast-scanning": "application-security",
+    "data-contract-consumer-impact": "data-engineering",
     "data-dense-design": "design",
     "data-engineer": "data-engineering",
     "data-engineering-data-driven-feature": "analytics",
@@ -1227,6 +1248,7 @@
     "design-thinking": "design",
     "design-token-alias-validation": "design",
     "design-token-contrast": "accessibility",
+    "design-token-rename-impact": "design",
     "design-ux": "design",
     "detect-ai-text": "writing",
     "deterministic-design": "design",
@@ -1266,6 +1288,7 @@
     "directory-submissions": "marketing",
     "disaster-recovery": "reliability",
     "disciplinary-pip-tracker": "human-resources",
+    "disclosure-case-handoff": "security",
     "discord-automation": "communication",
     "discord-bot-architect": "api-integration",
     "dispatch": "agent-orchestration",
@@ -1273,6 +1296,7 @@
     "distribute-skill-to-all-agents": "skill-authoring",
     "distributed-debugging-debug-trace": "debugging",
     "distributed-tracing": "reliability",
+    "ditaval-profile-review": "documentation",
     "ditto": "memory",
     "diypets-creator": "animation",
     "django-access-review": "application-security",
@@ -1383,6 +1407,7 @@
     "email-sequence": "marketing",
     "email-systems": "backend",
     "email-testing": "testing",
+    "email-thread-reconstruction": "communication",
     "embedded-agents-agent-sdk": "ai-agents",
     "embedded-agents-messages-api": "ai-agents",
     "embedding-strategies": "llm-development",
@@ -1423,6 +1448,7 @@
     "eu-uk-gmp-inspection-readiness": "privacy-compliance",
     "eu-web-compliance": "privacy-compliance",
     "evaluation": "agent-evaluation",
+    "event-index-reorg-reconciliation": "blockchain",
     "event-sourcing-architect": "architecture",
     "event-staffing-compliance": "privacy-compliance",
     "event-staffing-ordering": "human-resources",
@@ -1433,9 +1459,11 @@
     "evolution-concept": "knowledge-management",
     "exa-search": "research",
     "examprep-ai": "education",
+    "excel-defined-name-scope": "spreadsheet-processing",
     "executing-plans": "development",
     "expense-accounting": "accounting",
     "expense-management": "accounting",
+    "experiment-allocation-srm": "conversion-optimization",
     "experimental-thesis-supreme": "research",
     "explain-interface": "frontend",
     "explain-like-socrates": "education",
@@ -1486,6 +1514,7 @@
     "fda-crl-pai-cmc-readiness": "privacy-compliance",
     "fda-food-safety-auditor": "privacy-compliance",
     "fda-medtech-compliance-auditor": "privacy-compliance",
+    "feature-flag-retirement-review": "product",
     "feature-flags": "devops",
     "feature-tracking": "memory",
     "featured-snippet-optimizer": "seo",
@@ -1498,6 +1527,7 @@
     "ffmpeg-screen-recording-zoom-polish": "video",
     "ffuf-claude-skill": "security",
     "ffuf-web-fuzzing": "security",
+    "fhir-bundle-reference-review": "health",
     "fieldgrid-web-data": "market-research",
     "figma": "video",
     "figma-automation": "design",
@@ -1525,6 +1555,7 @@
     "first-report-worker": "backend",
     "fish-audio-colab": "audio",
     "fitness-analyzer": "health",
+    "fits-hdu-selection": "science",
     "five-axis-code-review": "code-quality",
     "fix-review": "application-security",
     "fixing-accessibility": "accessibility",
@@ -1532,6 +1563,7 @@
     "fixing-motion-performance": "animation",
     "fixlane-security-mcp": "security-operations",
     "flagrelease-entrance-flagos": "ai-ml",
+    "flaky-test-quarantine-review": "test-automation",
     "flash-compare": "lifestyle",
     "flat-design": "design",
     "flat-design-2": "design",
@@ -1586,6 +1618,7 @@
     "freecad-partdesign": "3d-modeling",
     "freecad-sketch-from-image": "3d-modeling",
     "freecad-spur-gear": "3d-modeling",
+    "freertos-stack-watermark-review": "embedded-systems",
     "freshdesk-automation": "customer-support",
     "freshservice-automation": "operations",
     "frontend-api-integration-patterns": "frontend",
@@ -1637,6 +1670,7 @@
     "gdocs-agent-memory": "memory",
     "gdpr-compliance": "privacy-compliance",
     "gdpr-data-handling": "privacy-compliance",
+    "gedcom-family-link-audit": "research",
     "gemini-agents": "agent-orchestration",
     "gemini-api-cli": "llm-development",
     "gemini-api-dev": "llm-development",
@@ -1700,6 +1734,7 @@
     "git-evidence-cv": "career-jobs",
     "git-hooks-automation": "version-control",
     "git-lfs-pointer-payload-audit": "version-control",
+    "git-mailmap-credit-review": "version-control",
     "git-name-status-path-parsing": "version-control",
     "git-pr-review": "version-control",
     "git-pr-workflows-git-workflow": "version-control",
@@ -1785,6 +1820,7 @@
     "gpu-kubernetes-operations": "containers",
     "gpu-rental-budget": "cloud",
     "gpu-server-management": "operations",
+    "gpx-track-continuity": "lifestyle",
     "graceful-shutdown": "backend",
     "gradient-design": "design",
     "grafana-dashboards": "reliability",
@@ -1803,8 +1839,10 @@
     "growth-engine": "marketing",
     "growth-loops": "marketing",
     "grpc-golang": "backend",
+    "gs1-digital-link-gtin": "supply-chain",
     "gsap-web": "animation",
     "gsc-pap": "seo",
+    "gtfs-linked-trips-audit": "geospatial",
     "guardrail-hooks": "agent-tooling",
     "guest-post-price-check": "seo",
     "guest-posting-opportunity-finder": "seo",
@@ -1984,11 +2022,13 @@
     "idor-testing": "security",
     "ignav-flight-search": "lifestyle",
     "ii-commons": "research",
+    "iiif-page-citation": "research",
     "ikea-style-manual": "graphic-design",
     "illyism-intro": "writing",
     "ilya-sutskever": "ai-ml",
     "image-alt-tag-generator": "accessibility",
     "image-generator": "images",
+    "image-metadata-reconciliation": "images",
     "image-ocr": "document-processing",
     "image-studio": "images",
     "imagen": "images",
@@ -2203,6 +2243,7 @@
     "learn": "education",
     "learning-career-development": "human-resources",
     "leave-management": "human-resources",
+    "ledger-rollforward-bridge": "finance",
     "ledger-tasks-yylo": "project-management",
     "legacy-modernizer": "development",
     "legal-advisor": "legal",
@@ -2268,6 +2309,7 @@
     "llm-structured-output": "llm-development",
     "llmops-platform-engineering": "ai-ml",
     "load-balancing": "operations",
+    "loc-edition-evidence": "research",
     "local-business-demo-pitch": "sales",
     "local-citation-finder": "seo",
     "local-keyword-generator": "seo",
@@ -2325,6 +2367,7 @@
     "mac-maintenance": "operations",
     "mac-mini-llm-lab": "llm-development",
     "machine-learning-ops-ml-pipeline": "ai-ml",
+    "macos-document-type-review": "desktop",
     "macos-menubar-tuist-app": "desktop",
     "macos-reverse": "security-operations",
     "macos-screen-recorder": "video",
@@ -2433,6 +2476,7 @@
     "memory-systems": "memory",
     "mental-health-analyzer": "health",
     "mentorship-program": "human-resources",
+    "merchant-variant-group-audit": "ecommerce",
     "mercury-mcp": "communication",
     "mermaid-expert": "graphic-design",
     "mesh-memory": "memory",
@@ -2477,6 +2521,7 @@
     "mobilebox-cloud-phones": "mobile",
     "mock-hunter": "testing",
     "mocktrap": "testing",
+    "model-card-evidence-review": "ai-ml",
     "model-handoff": "memory",
     "model-registry-governance": "ai-ml",
     "model-serving-kubernetes": "ai-ml",
@@ -2534,6 +2579,7 @@
     "musetalk": "social-media",
     "music-for-robots": "audio",
     "music-generation-studio": "audio",
+    "musicxml-measure-timing": "audio",
     "mysql": "database",
     "n8n-agents": "automation",
     "n8n-binary-and-data": "automation",
@@ -2656,6 +2702,7 @@
     "odoo-upgrade-advisor": "operations",
     "odoo-woocommerce-bridge": "api-integration",
     "odoo-xml-views-builder": "frontend",
+    "ods-package-preflight": "spreadsheet-processing",
     "odw": "agent-orchestration",
     "offboarding-exit": "human-resources",
     "offensive-osint": "security",
@@ -2683,9 +2730,11 @@
     "online-community-research": "market-research",
     "onnx-opset-compatibility-audit": "ai-ml",
     "ontoly-software-graph": "architecture",
+    "opc-ua-telemetry-mapping": "embedded-systems",
     "open-dynamic-workflows": "agent-orchestration",
     "open-source-marketing": "marketing",
     "openagentforum-coordination": "agent-orchestration",
+    "openapi-overlay-impact": "api-integration",
     "openapi-spec-generation": "documentation",
     "openapi-spec-generator": "documentation",
     "openclaw-deployment-hardening": "security",
@@ -2729,6 +2778,7 @@
     "osterwalder-canvas-architect": "business",
     "ot-ics": "security",
     "otc-fund-holding-period-check": "finance",
+    "otel-queue-context-review": "reliability",
     "oursmeme-bnb-perp-mcp": "blockchain",
     "outdated-advice-check": "research",
     "outlier-research": "market-research",
@@ -2746,6 +2796,7 @@
     "page-transition-animation": "animation",
     "pagerduty-automation": "reliability",
     "pagespeed-enhancer": "debugging",
+    "paginated-table-completeness": "web-scraping",
     "paid-ads": "marketing",
     "pakistan-payments-stack": "api-integration",
     "pangolinfo-amazon-data-research": "market-research",
@@ -2838,6 +2889,7 @@
     "platformer": "game-development",
     "playwright-java": "test-automation",
     "playwright-skill": "test-automation",
+    "playwright-trace-divergence": "browser-automation",
     "plc-program-design": "embedded-systems",
     "plotly": "data-science",
     "podcast-generation": "audio",
@@ -2883,6 +2935,7 @@
     "powershell-whatif-child-process": "programming-languages",
     "powershell-windows": "programming-languages",
     "ppl-personal-crm": "productivity",
+    "pptx-accessible-navigation": "presentation-processing",
     "pptx-deck-creation": "presentation-processing",
     "pqc-radar": "security",
     "pr-merge-champion": "version-control",
@@ -2897,6 +2950,7 @@
     "price-psychology-strategist": "business",
     "pricing": "business",
     "pricing-strategy": "business",
+    "print-bleed-geometry-review": "graphic-design",
     "prisma-expert": "database",
     "privacy-by-design": "privacy-compliance",
     "privacy-mask": "privacy-compliance",
@@ -2997,6 +3051,7 @@
     "qiskit": "science",
     "qoder-delegate": "agent-orchestration",
     "qrx": "graphic-design",
+    "qti-answer-key-audit": "education",
     "quality-nonconformance": "supply-chain",
     "quant-analyst": "finance",
     "quant-backtest-guard": "finance",
@@ -3120,6 +3175,7 @@
     "responsive-table-scroll-boundaries": "frontend",
     "restosignals": "sales",
     "resumable-implementation-contracts": "project-management",
+    "retention-event-risk-table": "data-science",
     "retro-design": "design",
     "retro-futurism": "design",
     "returns-reverse-logistics": "supply-chain",
@@ -3145,6 +3201,7 @@
     "risk-manager": "finance",
     "risk-metrics-calculation": "finance",
     "rizamo-social-publishing": "social-media",
+    "ro-crate-inventory": "research",
     "robius-app-architecture": "desktop",
     "robius-event-action": "desktop",
     "robius-matrix-integration": "api-integration",
@@ -3244,6 +3301,7 @@
     "same-idea-both-platforms": "social-media",
     "sandbase-mcp": "mcp",
     "sankhya-dashboard-html-jsp-custom-best-pratices": "frontend",
+    "sarif-baseline-reconciliation": "code-quality",
     "sast-configuration": "application-security",
     "sast-scanning": "application-security",
     "satori": "health",
@@ -3263,7 +3321,9 @@
     "scientific-critical-thinking": "research",
     "scientific-writing": "writing",
     "scikit-learn": "ai-ml",
+    "scim-identity-reconciliation": "identity-access",
     "score-eval": "agent-evaluation",
+    "scorm-launch-preflight": "education",
     "scout-buyers": "market-research",
     "scrapely-scrape": "web-scraping",
     "scrapingbee-cli": "web-scraping",
@@ -3298,6 +3358,7 @@
     "security-scanning-security-dependencies": "application-security",
     "security-scanning-security-hardening": "security",
     "security-scanning-security-sast": "application-security",
+    "security-txt-maintenance": "security",
     "seek-and-analyze-video": "video",
     "segment-automation": "analytics",
     "segment-cdp": "analytics",
@@ -3315,6 +3376,7 @@
     "senior-frontend": "frontend",
     "senior-fullstack": "development",
     "sentry-automation": "reliability",
+    "sentry-sourcemap-artifact-review": "debugging",
     "seo": "seo",
     "seo-aeo-blog-writer": "seo",
     "seo-aeo-content-cluster": "seo",
@@ -3571,10 +3633,13 @@
     "supply-chain-attack-response": "security-operations",
     "supply-chain-risk-auditor": "application-security",
     "supply-chain-security": "application-security",
+    "support-csat-theme-audit": "customer-support",
+    "support-sla-clock-audit": "customer-support",
     "suprsonic-watch-video": "video",
     "suprsonic-web-data": "web-scraping",
     "surfaceloom-verify": "testing",
     "survey-generator": "research",
+    "survey-wording-bias-review": "market-research",
     "survival-crafting": "game-development",
     "suzhe-ui": "design",
     "sveltekit": "frontend",
@@ -3615,6 +3680,7 @@
     "talking-head": "video",
     "talking-head-b-roll": "video",
     "tanstack-query-expert": "frontend",
+    "tap-stream-reconciliation": "testing",
     "tapline-search-api": "web-scraping",
     "task-archive": "memory",
     "task-intelligence": "agent-orchestration",
@@ -3681,6 +3747,7 @@
     "text-translator": "writing",
     "textme": "agent-tooling",
     "textured-gradients": "graphic-design",
+    "thai-word-boundary-testing": "programming-languages",
     "the-ai-panel": "writing",
     "the-honoured-one": "agent-tooling",
     "theme-factory": "presentation-processing",
@@ -3730,6 +3797,7 @@
     "tools-page-seo-optimizer": "seo",
     "top-web-vulnerabilities": "security",
     "tower-defense": "game-development",
+    "traceparent-hop-audit": "reliability",
     "track-management": "project-management",
     "traderspy-market-briefing": "finance",
     "traderspy-market-screener": "finance",
@@ -3773,6 +3841,7 @@
     "trtc-sdk-log-analysis": "debugging",
     "trtc-voice-ai-starter": "ai-agents",
     "trust-calibrator": "marketing",
+    "ttml-inherited-timing": "accessibility",
     "tune-monitor": "reliability",
     "tunesmith": "audio",
     "turborepo-caching": "developer-tools",
@@ -3894,6 +3963,7 @@
     "variant-analysis": "application-security",
     "varlock": "identity-access",
     "varlock-claude-skill": "identity-access",
+    "vcard-import-preflight": "productivity",
     "vector-database-engineer": "database",
     "vector-database-ops": "database",
     "vector-index-tuning": "database",
@@ -3963,6 +4033,7 @@
     "waf-setup": "security",
     "ward-audit": "security-operations",
     "warehouse": "analytics",
+    "warehouse-movement-timeline": "supply-chain",
     "warp-delegate": "agent-orchestration",
     "warren-buffett": "finance",
     "wasm-component-wit-compatibility": "testing",
@@ -3983,7 +4054,9 @@
     "web-design-system": "design",
     "web-games": "game-development",
     "web-glassmorphism": "design",
+    "web-locks-contention-review": "frontend",
     "web-media-getter": "images",
+    "web-midi-port-lifecycle": "audio",
     "web-performance-optimization": "debugging",
     "web-project-brainstorming": "design",
     "web-review": "design",
@@ -4002,6 +4075,7 @@
     "webmcp-lint": "mcp",
     "webrouter-browser": "browser-automation",
     "webrouter-research": "research",
+    "webvtt-cue-timeline": "video",
     "wechat-cover-maker": "graphic-design",
     "wechat-official-account-strategist": "social-media",
     "weightloss-analyzer": "health",
@@ -4035,6 +4109,7 @@
     "wireshark-analysis": "security-operations",
     "wjttc-builder": "test-automation",
     "wjttc-tester": "test-automation",
+    "wms-layer-request-review": "geospatial",
     "woo-guard": "code-quality",
     "word-count-structure-checker": "writing",
     "wordpress": "development",
@@ -4048,6 +4123,7 @@
     "workflow-orchestration-patterns": "architecture",
     "workflow-patterns": "project-management",
     "workflow-yylo": "knowledge-management",
+    "workforce-headcount-bridge": "human-resources",
     "workorai": "career-jobs",
     "worktable-mcp": "knowledge-management",
     "wp-acf-to-blocks": "development",
@@ -4072,6 +4148,7 @@
     "x402-express-wrapper": "blockchain",
     "x402-wire-watch": "testing",
     "xanguard": "api-integration",
+    "xapi-voiding-audit": "education",
     "xarray-coordinate-alignment": "data-science",
     "xbox-codemode": "game-development",
     "xdg-autostart-entry-selection-audit": "operations",
@@ -4082,6 +4159,7 @@
     "xdg-icon-theme-fallback-testing": "operations",
     "xdg-mime-default-handler-resolution-testing": "operations",
     "xiaohongshu-content-strategist": "social-media",
+    "xliff-inline-code-audit": "writing",
     "xlsx-formula-cache-verification": "spreadsheet-processing",
     "xml-sitemap-visualizer": "seo",
     "xss-html-injection": "security",
@@ -4123,6 +4201,7 @@
     "zod-validation-expert": "programming-languages",
     "zoho-crm-automation": "sales",
     "zoom-automation": "communication",
+    "zotero-duplicate-review": "knowledge-management",
     "zustand-store-ts": "frontend"
   },
   "retiredFilters": {
@@ -5179,6 +5258,9 @@
     "a2a-card-lint": [
       "a2a"
     ],
+    "a2a-task-lifecycle-review": [
+      "a2a"
+    ],
     "a4a": [
       "a4a",
       "python"
@@ -5241,6 +5323,10 @@
       "composio",
       "rube"
     ],
+    "activitypub-delivery-audit": [
+      "activitypub",
+      "json-ld"
+    ],
     "ad-creative": [
       "google-ads",
       "linkedin",
@@ -5283,6 +5369,10 @@
     "after-effects": [
       "after-effects"
     ],
+    "agent-client-turn-audit": [
+      "acp-agent-client",
+      "json-rpc"
+    ],
     "agent-framework-azure-ai-py": [
       "azure",
       "microsoft-agent-framework",
@@ -5319,6 +5409,11 @@
     ],
     "agent-reels": [
       "1human"
+    ],
+    "agent-skill-portability-matrix": [
+      "agent-skills",
+      "markdown",
+      "yaml"
     ],
     "agent-skill-security-audit": [
       "sarif",
@@ -5361,6 +5456,9 @@
       "python"
     ],
     "agentmail": [
+      "agentmail"
+    ],
+    "agentmail-event-deduplication": [
       "agentmail"
     ],
     "agentphone": [
@@ -5549,6 +5647,10 @@
     ],
     "akf-trust-metadata": [
       "akf"
+    ],
+    "akoma-ntoso-reference-audit": [
+      "akoma-ntoso",
+      "xml"
     ],
     "algolia-search": [
       "algolia",
@@ -5855,6 +5957,9 @@
     "appstream-desktop-launchable-audit": [
       "appstream",
       "linux"
+    ],
+    "arcgis-layer-selection": [
+      "arcgis-js"
     ],
     "architecture-diagram-svg": [
       "nodejs",
@@ -7527,6 +7632,13 @@
       "python",
       "sqlite"
     ],
+    "bpmn-gateway-token-review": [
+      "bpmn"
+    ],
+    "bpmn-style-rule-review": [
+      "bpmn",
+      "xml"
+    ],
     "brand-guidelines-anthropic": [
       "anthropic"
     ],
@@ -7605,6 +7717,9 @@
       "expo-router",
       "react",
       "react-native"
+    ],
+    "buildpack-detection-review": [
+      "buildpacks"
     ],
     "bullmq-specialist": [
       "bullmq",
@@ -7725,6 +7840,10 @@
       "base",
       "carbonmark",
       "x402"
+    ],
+    "carddav-conflict-review": [
+      "carddav",
+      "vcard"
     ],
     "career-ops": [
       "career-ops"
@@ -8050,6 +8169,10 @@
       "aws",
       "azure",
       "google-cloud"
+    ],
+    "cloudevents-replay-audit": [
+      "cloudevents",
+      "json"
     ],
     "cloudflare-pages": [
       "cloudflare",
@@ -8381,6 +8504,10 @@
     "cron-doctor": [
       "cron"
     ],
+    "csaf-product-reference-audit": [
+      "csaf",
+      "json"
+    ],
     "csharp": [
       "csharp"
     ],
@@ -8432,6 +8559,10 @@
     ],
     "dali-short-address-commissioner": [
       "dali"
+    ],
+    "dap-request-correlation": [
+      "dap",
+      "json"
     ],
     "dark-money": [
       "dark-money"
@@ -8620,6 +8751,10 @@
     "design-token-contrast": [
       "wcag"
     ],
+    "design-token-rename-impact": [
+      "css",
+      "dtcg"
+    ],
     "detect-ai-text": [
       "stipple"
     ],
@@ -8712,6 +8847,11 @@
     "distributed-tracing": [
       "grafana-tempo",
       "jaeger"
+    ],
+    "ditaval-profile-review": [
+      "dita",
+      "ditaval",
+      "xml"
     ],
     "ditto": [
       "ditto"
@@ -9117,6 +9257,9 @@
       "react",
       "wcag"
     ],
+    "event-index-reorg-reconciliation": [
+      "evm"
+    ],
     "event-staffing-ordering": [
       "tempguru"
     ],
@@ -9125,6 +9268,11 @@
     ],
     "exa-search": [
       "exa"
+    ],
+    "excel-defined-name-scope": [
+      "excel",
+      "xlsx",
+      "xml"
     ],
     "exploded-view": [
       "threejs"
@@ -9316,6 +9464,10 @@
     "ffuf-web-fuzzing": [
       "ffuf"
     ],
+    "fhir-bundle-reference-review": [
+      "fhir",
+      "json"
+    ],
     "fieldgrid-web-data": [
       "app-store",
       "bluesky",
@@ -9394,6 +9546,10 @@
       "google-drive",
       "mcp",
       "python"
+    ],
+    "fits-hdu-selection": [
+      "astropy",
+      "fits"
     ],
     "fixing-accessibility": [
       "aria",
@@ -9564,6 +9720,9 @@
     "freecad-spur-gear": [
       "freecad"
     ],
+    "freertos-stack-watermark-review": [
+      "freertos"
+    ],
     "freshdesk-automation": [
       "composio",
       "freshdesk",
@@ -9695,6 +9854,9 @@
       "antigravity",
       "google-docs",
       "google-drive"
+    ],
+    "gedcom-family-link-audit": [
+      "gedcom"
     ],
     "gemini-agents": [
       "antigravity",
@@ -9879,6 +10041,9 @@
     "git-lfs-pointer-payload-audit": [
       "git",
       "git-lfs"
+    ],
+    "git-mailmap-credit-review": [
+      "git"
     ],
     "git-name-status-path-parsing": [
       "git"
@@ -10158,6 +10323,10 @@
       "docker",
       "nvidia"
     ],
+    "gpx-track-continuity": [
+      "gpx",
+      "xml"
+    ],
     "grafana-dashboards": [
       "grafana",
       "terraform"
@@ -10197,6 +10366,9 @@
       "grpc",
       "protobuf"
     ],
+    "gs1-digital-link-gtin": [
+      "gs1-digital-link"
+    ],
     "gsap-web": [
       "gsap"
     ],
@@ -10207,6 +10379,9 @@
       "gsc-pap",
       "mcp",
       "pagespeed-insights"
+    ],
+    "gtfs-linked-trips-audit": [
+      "gtfs"
     ],
     "gxp-validation-csa": [
       "gamp-5"
@@ -10638,12 +10813,19 @@
       "ii-commons",
       "pubmed"
     ],
+    "iiif-page-citation": [
+      "iiif",
+      "json"
+    ],
     "ikea-style-manual": [
       "html",
       "svg"
     ],
     "image-generator": [
       "gemini"
+    ],
+    "image-metadata-reconciliation": [
+      "xmp"
     ],
     "image-ocr": [
       "assetfeed"
@@ -11310,6 +11492,9 @@
       "nginx",
       "terraform"
     ],
+    "loc-edition-evidence": [
+      "json"
+    ],
     "local-legal-seo-audit": [
       "google-business-profile"
     ],
@@ -11434,6 +11619,10 @@
     "mac-mini-llm-lab": [
       "macos",
       "ollama"
+    ],
+    "macos-document-type-review": [
+      "macos",
+      "swiftui"
     ],
     "macos-menubar-tuist-app": [
       "macos",
@@ -11785,6 +11974,9 @@
     "memory-forensics": [
       "volatility"
     ],
+    "merchant-variant-group-audit": [
+      "google-merchant-center"
+    ],
     "mercury-mcp": [
       "mercury"
     ],
@@ -12069,6 +12261,10 @@
     ],
     "music-generation-studio": [
       "beatra"
+    ],
+    "musicxml-measure-timing": [
+      "musicxml",
+      "xml"
     ],
     "mysql": [
       "mysql"
@@ -12479,6 +12675,11 @@
       "odoo",
       "xml"
     ],
+    "ods-package-preflight": [
+      "ods",
+      "xml",
+      "zip"
+    ],
     "odw": [
       "odw"
     ],
@@ -12555,6 +12756,10 @@
       "ontoly",
       "typescript"
     ],
+    "opc-ua-telemetry-mapping": [
+      "esp32",
+      "opc-ua"
+    ],
     "open-dynamic-workflows": [
       "odw"
     ],
@@ -12565,6 +12770,11 @@
       "openagentforum",
       "python",
       "swarmrelay"
+    ],
+    "openapi-overlay-impact": [
+      "openapi",
+      "openapi-overlay",
+      "yaml"
     ],
     "openapi-spec-generation": [
       "openapi"
@@ -12686,6 +12896,10 @@
       "modbus",
       "plc",
       "scada"
+    ],
+    "otel-queue-context-review": [
+      "opentelemetry",
+      "trace-context"
     ],
     "oursmeme-bnb-perp-mcp": [
       "bnb-chain",
@@ -13006,6 +13220,9 @@
       "nodejs",
       "playwright"
     ],
+    "playwright-trace-divergence": [
+      "playwright"
+    ],
     "plc-program-design": [
       "plc",
       "scl"
@@ -13164,6 +13381,11 @@
     "ppl-personal-crm": [
       "ppl"
     ],
+    "pptx-accessible-navigation": [
+      "powerpoint",
+      "pptx",
+      "xml"
+    ],
     "pptx-deck-creation": [
       "powerpoint",
       "pptx"
@@ -13195,6 +13417,9 @@
       "html",
       "pressplot",
       "svg"
+    ],
+    "print-bleed-geometry-review": [
+      "pdf"
     ],
     "prisma-expert": [
       "mysql",
@@ -13433,6 +13658,10 @@
     "qrx": [
       "qr-code",
       "qrx"
+    ],
+    "qti-answer-key-audit": [
+      "qti",
+      "xml"
     ],
     "quant-backtest-guard": [
       "python"
@@ -13802,6 +14031,10 @@
       "x-twitter",
       "youtube"
     ],
+    "ro-crate-inventory": [
+      "json-ld",
+      "ro-crate"
+    ],
     "robius-app-architecture": [
       "makepad",
       "robius",
@@ -14149,6 +14382,10 @@
       "sankhya",
       "sql"
     ],
+    "sarif-baseline-reconciliation": [
+      "json",
+      "sarif"
+    ],
     "sast-configuration": [
       "codeql",
       "semgrep",
@@ -14204,6 +14441,15 @@
     "scikit-learn": [
       "python",
       "scikit-learn"
+    ],
+    "scim-identity-reconciliation": [
+      "json",
+      "scim"
+    ],
+    "scorm-launch-preflight": [
+      "scorm",
+      "xml",
+      "zip"
     ],
     "scout-buyers": [
       "mcp",
@@ -14283,6 +14529,9 @@
       "pci-dss",
       "soc2"
     ],
+    "security-txt-maintenance": [
+      "security-txt"
+    ],
     "seek-and-analyze-video": [
       "instagram",
       "memories-ai",
@@ -14352,6 +14601,10 @@
     "sentry-automation": [
       "composio",
       "rube",
+      "sentry"
+    ],
+    "sentry-sourcemap-artifact-review": [
+      "javascript",
       "sentry"
     ],
     "seo-aeo-meta-description-generator": [
@@ -15070,6 +15323,12 @@
       "syft",
       "trivy"
     ],
+    "support-csat-theme-audit": [
+      "csv"
+    ],
+    "support-sla-clock-audit": [
+      "csv"
+    ],
     "suprsonic-watch-video": [
       "instagram",
       "mcp",
@@ -15249,6 +15508,9 @@
       "nextjs",
       "react",
       "tanstack-query"
+    ],
+    "tap-stream-reconciliation": [
+      "tap"
     ],
     "tapline-search-api": [
       "brave-search",
@@ -15535,6 +15797,10 @@
       "claude-code",
       "tokenwise"
     ],
+    "traceparent-hop-audit": [
+      "http",
+      "trace-context"
+    ],
     "track-management": [
       "conductor"
     ],
@@ -15700,6 +15966,10 @@
     "trtc-voice-ai-starter": [
       "tencent-cloud",
       "tencent-rtc"
+    ],
+    "ttml-inherited-timing": [
+      "ttml",
+      "xml"
     ],
     "tune-monitor": [
       "monte-carlo",
@@ -16060,6 +16330,9 @@
       "claude",
       "varlock"
     ],
+    "vcard-import-preflight": [
+      "vcard"
+    ],
     "vector-database-engineer": [
       "milvus",
       "pgvector",
@@ -16370,11 +16643,18 @@
       "pixijs",
       "threejs"
     ],
+    "web-locks-contention-review": [
+      "web-locks"
+    ],
     "web-media-getter": [
       "openverse",
       "pexels",
       "pixabay",
       "wikimedia"
+    ],
+    "web-midi-port-lifecycle": [
+      "midi",
+      "web-midi"
     ],
     "web-performance-optimization": [
       "core-web-vitals",
@@ -16424,6 +16704,9 @@
     "webrouter-research": [
       "python",
       "webrouter"
+    ],
+    "webvtt-cue-timeline": [
+      "webvtt"
     ],
     "wechat-cover-maker": [
       "beatra",
@@ -16667,6 +16950,10 @@
       "x-twitter",
       "xanguard"
     ],
+    "xapi-voiding-audit": [
+      "json",
+      "xapi"
+    ],
     "xarray-coordinate-alignment": [
       "python",
       "xarray"
@@ -16706,6 +16993,10 @@
     ],
     "xiaohongshu-content-strategist": [
       "xiaohongshu"
+    ],
+    "xliff-inline-code-audit": [
+      "xliff",
+      "xml"
     ],
     "xlsx-formula-cache-verification": [
       "excel",
@@ -16856,6 +17147,9 @@
       "composio",
       "rube",
       "zoom"
+    ],
+    "zotero-duplicate-review": [
+      "zotero"
     ],
     "zustand-store-ts": [
       "typescript",

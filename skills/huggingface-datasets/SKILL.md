@@ -129,3 +129,7 @@ Check the available dataset configurations and splits first. Request only the re
 
 - Imported upstream skill; verify credentials, permissions, and safety boundaries before execution.
 - Does not replace environment-specific validation, testing, or maintainer review.
+
+## Compatibility
+
+This procedure also covers `hugging-face-dataset-viewer`. Verify the subset and split before paginating. Compare row counts against the reported size and distinguish empty results from unsupported filters.

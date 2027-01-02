@@ -1,3 +1,4 @@
+import { browseEntries } from '../utils/catalogGroups';
 import { LocalProse } from '../i18n/LocalProse';
 import { t, localLink, currentLanguage } from '../i18n/site';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -218,7 +219,13 @@ export function Home(): React.ReactElement {
     technologies,
     shortlist: scopeFilter === 'shortlist' ? selectedIds : null,
   }), [riskFilter, sourceFilter, technologies, scopeFilter, selectedIds]);
-  const scopedSkills = useMemo(() => filterCatalogScope(searchMatches.skills, scope), [searchMatches, scope]);
+  const [showAllIds, setShowAllIds] = useState(false);
+  const browsing = !debouncedSearch.trim() && !requiredTerms.trim() && !scope.shortlist
+    && !technologies.length && riskFilter === 'all' && sourceFilter === 'all' && categoryFilter === 'all';
+  const scopedSkills = useMemo(() => {
+    const matches = filterCatalogScope(searchMatches.skills, scope);
+    return browsing && !showAllIds ? browseEntries(matches) : matches;
+  }, [searchMatches, scope, browsing, showAllIds]);
   const categoryStats = useMemo(() => scopedSkills === skills ? allCategoryStats : categoryCounts(scopedSkills),
     [allCategoryStats, scopedSkills, skills]);
   const quickCategories = categories.filter((category) =>
@@ -498,6 +505,12 @@ export function Home(): React.ReactElement {
             <div>
               <h2 id="catalog-results-title">{filteredSkills.length.toLocaleString(currentLanguage())} {t(filteredSkills.length === 1 ? 'skill' : 'skills')}</h2>
               <p>{t('Read the instructions and requirements before choosing.')}</p>
+              {browsing && (
+                <label>
+                  <input type="checkbox" checked={showAllIds} onChange={(event) => setShowAllIds(event.target.checked)} />
+                  {' '}Show grouped IDs separately
+                </label>
+              )}
             </div>
             {syncFeatureEnabled ? (
               <button type="button" onClick={() => void handleSync()} disabled={syncing}>

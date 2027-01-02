@@ -1,0 +1,107 @@
+{
+  "blender-supreme": [
+    "blender-analog-found-footage-horror",
+    "blender-apocalypse-worlds",
+    "blender-biome-worlds",
+    "blender-body-horror-style",
+    "blender-brutalist-mood",
+    "blender-cartoon-style",
+    "blender-character-archetypes",
+    "blender-chibi-style",
+    "blender-comic-book-style",
+    "blender-cosmic-eldritch-horror",
+    "blender-cozy-wholesome-mood",
+    "blender-dark-gritty-mood",
+    "blender-dream-surreal-mood",
+    "blender-dream-weirdcore-style",
+    "blender-fantasy-worlds",
+    "blender-folk-horror-style",
+    "blender-frutiger-aero-style",
+    "blender-genre-action-combat",
+    "blender-genre-card-party-idle",
+    "blender-genre-metroidvania-roguelike",
+    "blender-genre-narrative-vn",
+    "blender-genre-open-world-sandbox",
+    "blender-genre-puzzle-platformer",
+    "blender-genre-racing-sports",
+    "blender-genre-rpg",
+    "blender-genre-shooter",
+    "blender-genre-soulslike",
+    "blender-genre-stealth",
+    "blender-genre-strategy-sim",
+    "blender-genre-survival",
+    "blender-hand-painted-style",
+    "blender-hd-2d-style",
+    "blender-historical-worlds",
+    "blender-indie-horror-aesthetics",
+    "blender-liminal-space-style",
+    "blender-manga-style",
+    "blender-mascot-puppet-horror",
+    "blender-minimalist-style",
+    "blender-neon-retrofuturism",
+    "blender-noir-style",
+    "blender-painterly-style",
+    "blender-pixel-art-style",
+    "blender-retro-16bit-style",
+    "blender-retro-8bit-style",
+    "blender-sci-fi-punk-worlds",
+    "blender-stop-motion-craft-style",
+    "blender-vector-style",
+    "blender-visual-console-eras"
+  ],
+  "brand-guidelines-anthropic": [
+    "brand-guidelines-community"
+  ],
+  "code-refactoring-tech-debt": [
+    "codebase-cleanup-tech-debt"
+  ],
+  "context-management-context-restore": [
+    "code-refactoring-context-restore"
+  ],
+  "debugging-toolkit-smart-debug": [
+    "debugging-toolkit"
+  ],
+  "documentation-generation-doc-generate": [
+    "code-documentation-doc-generate"
+  ],
+  "error-debugging-multi-agent-review": [
+    "performance-testing-review-multi-agent-review"
+  ],
+  "error-diagnostics-error-analysis": [
+    "error-debugging-error-analysis"
+  ],
+  "fp-ts-errors": [
+    "fp-errors"
+  ],
+  "fp-ts-pragmatic": [
+    "fp-pragmatic"
+  ],
+  "fp-ts-react": [
+    "fp-react"
+  ],
+  "hf-cli": [
+    "hugging-face-cli"
+  ],
+  "hosted-agents-v2-py": [
+    "agents-v2-py"
+  ],
+  "huggingface-datasets": [
+    "hugging-face-dataset-viewer"
+  ],
+  "internal-comms": [
+    "internal-comms-anthropic",
+    "internal-comms-community"
+  ],
+  "pr-writer": [
+    "create-pr"
+  ],
+  "python-development-python-scaffold": [
+    "python-development"
+  ],
+  "reel-zach-d-films": [
+    "reel-zach-3d-films"
+  ],
+  "tdd-workflows-tdd-cycle": [
+    "tdd-workflows"
+  ]
+}
