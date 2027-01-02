@@ -194,6 +194,9 @@ test("hosted topic pages match the verified local catalog on each endpoint", { s
       const logo = fs.readFileSync(new URL("../plugin/assets/aas-logo.png", import.meta.url)).toString("base64");
       assert.ok(app.text.includes('src="data:image/png;base64,' + logo + '"'));
       assert.ok(Buffer.byteLength(app.text) < 1024 * 1024);
+      const icon = fs.readFileSync(new URL("../dashboard/icon.png", import.meta.url));
+      assert.deepEqual([icon.readUInt32BE(16), icon.readUInt32BE(20)], [48, 48]);
+      assert.ok(app.text.includes('<link rel="icon" type="image/png" sizes="48x48" href="data:image/png;base64,' + icon.toString("base64") + '"'));
       assert.match(app.text, /<title>AAS Core<\/title>/);
       assert.doesNotMatch(app.text, /APP_SCRIPT|FONT_DATA|<script src=/);
       const launch = await invoke("tools/call", { name: "open_aas_core", arguments: {} });

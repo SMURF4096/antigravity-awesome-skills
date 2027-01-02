@@ -106,6 +106,7 @@ const dashboard = {
 const launch = {
   name: "open_aas_core",
   title: dashboard.name,
+  icons: [{ src: __AAS_ICON__, mimeType: "image/png", sizes: ["48x48"] }],
   description: "Browse the AAS catalog, compare skills and prepare a stack.",
   inputSchema: { type: "object", properties: {}, additionalProperties: false },
   annotations: core.TOOL_DEFINITIONS[0].annotations,

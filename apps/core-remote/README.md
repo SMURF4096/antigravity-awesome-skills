@@ -16,7 +16,9 @@ On `/mcp` and `/mcp/full`, the app-only `open_aas_core` tool accepts
 `{}` from the global sidebar or the thread panel. Both load the same
 self-contained `ui://aas-core/dashboard.html` resource. The legacy endpoint
 has no UI. Rebuild with `npm run build` after changing `dashboard/`.
-The icon comes from the public plugin's `plugin/assets/aas-logo.png`. Outfit and
+The header uses the public plugin's `plugin/assets/aas-logo.png`. When replacing it,
+resize the same PNG to 48×48 as `dashboard/icon.png` for the MCP tool and tab favicon.
+Outfit and
 the MCP Apps client are bundled locally with their licenses.
 
 In an MCP Apps host, test both entries with a narrow and a wide viewport.

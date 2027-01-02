@@ -192,6 +192,8 @@ esbuild
     target: "es2022",
     external: ["node:*", "cloudflare:workers", path.join(out, "catalog.bin"), path.join(out, "topics.bin")],
     define: {
+      __AAS_ICON__: JSON.stringify("data:image/png;base64," +
+        fs.readFileSync(path.join(__dirname, "dashboard/icon.png")).toString("base64")),
       __AAS_DASHBOARD__: JSON.stringify(require("./dashboard/build.cjs")()),
       __REVIEWED_UI_DATA__: JSON.stringify(dashboardData(catalog, notes, enabled)),
       __FULL_UI_DATA__: JSON.stringify(dashboardData(catalog, notes)),

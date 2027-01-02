@@ -17,6 +17,7 @@ module.exports = function dashboard() {
   }).outputFiles[0].text;
   return read("index.html")
     .toString()
+    .replace("ICON_DATA", read("icon.png").toString("base64"))
     .replace("MARK_DATA", read("../plugin/assets/aas-logo.png").toString("base64"))
     .replace("APP_STYLE", () => read("style.css").toString())
     .replace(

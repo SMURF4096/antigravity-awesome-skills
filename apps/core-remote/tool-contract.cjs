@@ -25,9 +25,13 @@ function assertToolContract(tools, product = false) {
   assert.equal(tools.length, product ? 11 : 9);
   if (product) {
     const launch = tools.at(-1);
-    assert.deepEqual(Object.keys(launch).sort(), ["_meta", "annotations", "description", "inputSchema", "name", "title"]);
+    assert.deepEqual(Object.keys(launch).sort(), ["_meta", "annotations", "description", "icons", "inputSchema", "name", "title"]);
     assert.equal(launch.name, "open_aas_core");
     assert.equal(launch.title, "AAS Core");
+    const icon = require("node:fs").readFileSync(require("node:path").join(__dirname, "dashboard/icon.png"));
+    assert.deepEqual(launch.icons, [{
+      src: "data:image/png;base64," + icon.toString("base64"), mimeType: "image/png", sizes: ["48x48"],
+    }]);
     assert.equal(launch.description, "Browse the AAS catalog, compare skills and prepare a stack.");
     assert.deepEqual(launch.annotations, tools[0].annotations);
     assert.deepEqual(launch.inputSchema, { type: "object", properties: {}, additionalProperties: false });
