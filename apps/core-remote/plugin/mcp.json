@@ -3,7 +3,12 @@
   "mcpServers": {
     "aas-core": {
       "type": "streamable-http",
-      "url": "https://aas-core.aas-core-remote.workers.dev/mcp"
+      "url": "https://aas-core.aas-core-remote.workers.dev/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": { "type": "none" }
+        }
+      }
     }
   }
 }

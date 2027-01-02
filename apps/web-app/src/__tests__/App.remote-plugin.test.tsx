@@ -18,6 +18,9 @@ it.each([
   expect(screen.getByText(/Publisher: Niccolò Lucioli|published by Niccolò Lucioli/)).toBeInTheDocument();
   if (route === '/plugins/aas-core/privacy/') {
     expect(screen.getByText(/Ordinary MCP 2026-07-28 requests/)).toHaveTextContent('without a saved transport session');
+    const dashboard = screen.getByText(/Discover matches selected project files locally/);
+    expect(dashboard).toHaveTextContent('browser storage for skill IDs and stack names');
+    expect(dashboard).toHaveTextContent('shares the displayed text with the host chat');
     expect(screen.getByText(/Cloudflare Durable Objects backed by SQLite/)).toHaveTextContent('20 minutes from creation');
     expect(screen.getByText(/An MCP DELETE request/)).toHaveTextContent('An audited selection expires independently');
     expect(screen.getByText(/Neon Postgres in Frankfurt/)).toHaveTextContent('pseudonymous tag');

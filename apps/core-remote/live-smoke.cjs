@@ -77,6 +77,12 @@ async function checkModern() {
   }
   assert.ok((await invoke("server/discover")).supportedVersions.includes(version));
   assertToolContract((await invoke("tools/list")).tools, true);
+  const launch = await invoke("tools/call", { name: "open_aas_core", arguments: {} });
+  assert.equal(launch.content[0].text, "AAS Core");
+  const dashboard = await invoke("resources/read", { uri: "ui://aas-core/dashboard.html" });
+  const logo = require("node:fs").readFileSync(require("node:path").join(__dirname, "plugin/assets/aas-logo.png")).toString("base64");
+  assert.ok(dashboard.contents[0].text.includes('src="data:image/png;base64,' + logo + '"'));
+  checks.push("dashboard launch and public plugin logo");
   const lookup = await invoke("tools/call", {
     name: "get_skill", arguments: { id: "python-pro", includeContent: true },
   });

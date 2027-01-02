@@ -243,17 +243,22 @@
     "title": "AAS Core privacy",
     "description": "What AAS Core sends to Cloudflare and Neon, when sessions and selection traces expire, and how the remote MCP service differs from local use.",
     "intro": "Privacy for the AAS Core remote preview.",
-    "lede": "Publisher: Niccolò Lucioli. Updated 29 December 2026. This notice covers the remote MCP service for Codex and ChatGPT. Local AAS bundles and the catalog website handle data separately.",
+    "lede": "Publisher: Niccolò Lucioli. Updated 2 January 2027. This notice covers the remote MCP service for Codex and ChatGPT. Local AAS bundles and the catalog website handle data separately.",
     "sections": [
       {
         "title": "Data your client sends",
         "body": "Your client sends MCP tool arguments to the Cloudflare-hosted service. These may include search queries, project goals, skill IDs, manifests and optional selection evidence. Do not send credentials, secrets or sensitive project information. The service cannot read your local filesystem or execute catalog scripts.",
         "links": [
           {
-            "label": "Remote service privacy notice of 29 December 2026",
+            "label": "Remote service privacy notice of 2 January 2027",
             "href": "https://aas-core.aas-core-remote.workers.dev/privacy"
           }
         ]
+      },
+      {
+        "title": "Dashboard data",
+        "body": "Discover matches selected project files locally. The dashboard does not upload those files. Favorites and saved stacks use browser storage for skill IDs and stack names when available. Remove them in the dashboard or clear site data. Sending a message from the dashboard shares the displayed text with the host chat.",
+        "links": []
       },
       {
         "title": "Sessions and selection records",

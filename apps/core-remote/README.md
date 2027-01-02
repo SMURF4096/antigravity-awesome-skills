@@ -2,13 +2,44 @@
 
 The dedicated AAS Core Free account hosts the public `aas-core` Worker. OpenAI calls its existing Streamable HTTP endpoint. Stable AAS catalog releases can refresh this server without changing the plugin ZIP.
 
-GitHub release tags can move. Record and verify the full published commit before deploying or retrying a deployment. The release workflow checks the catalog digest, file payloads, and published MCP tool definitions. It rejects incompatible tool changes, downgrades, and builds above the Workers Free size and asset limits. Deployment checks the live catalog and runtime identities, the nine legacy tools, the ten product tools, stateless discovery and reads, and direct access denial for an internal asset. If a known candidate fails the live checks, the deployment restores the previous Worker version. An unknown deployment result requires inspection.
+GitHub release tags can move. Record and verify the full published commit before deploying or retrying a deployment. The release workflow checks the catalog digest, file payloads, and published MCP tool definitions. It rejects incompatible tool changes, downgrades, and builds above the Workers Free size and asset limits. Deployment checks the live catalog and runtime identities, the nine legacy tools, the ten product tools and the app launcher, stateless discovery and reads, and direct access denial for an internal asset. If a known candidate fails the live checks, the deployment restores the previous Worker version. An unknown deployment result requires inspection.
 
 For the initial catch-up, run **AAS Core catalog deploy** from protected main with the published tag and `deploy: false`. Set `AAS_CORE_CLOUDFLARE_API_TOKEN` in GitHub Actions to a token with Workers Scripts write access restricted to the dedicated account. Run the same tag with `deploy: true` and verify the live result. Then set the repository variable `AAS_CORE_AUTO_DEPLOY` to `true` to enable production deploys for future stable releases. Turn it off to pause automated deploys.
 
 Use only the existing dedicated Workers Free account. The workflow uses a standard runner in the public repository and needs no paid service, billing credentials, or deployment access to other sites. Application throttles and the account's platform quota both apply. Rejected requests can still count against the platform allowance.
 
 The OpenAI domain verification response and the reviewed demo are intentionally public and remain available at their existing URLs.
+
+### AAS Core dashboard
+
+On `/mcp` and `/mcp/full`, the app-only `open_aas_core` tool accepts
+`{}` from the global sidebar or the thread panel. Both load the same
+self-contained `ui://aas-core/dashboard.html` resource. The legacy endpoint
+has no UI. Rebuild with `npm run build` after changing `dashboard/`.
+The icon comes from the public plugin's `plugin/assets/aas-logo.png`. Outfit and
+the MCP Apps client are bundled locally with their licenses.
+
+In an MCP Apps host, test both entries with a narrow and a wide viewport.
+Search for Python, page forward and back, preview the guide and its files,
+then compare two skills. Enter a goal to compose and inspect a manifest.
+The six-skill limit follows the comparison tool. Each view keeps its own
+selection in memory. Only the explicit send button requests a chat message.
+If the host declines, check the thread before copying the editable text.
+No file installation, script execution or remote UI assets are required.
+
+Discover can send a user-reviewed project analysis request to the current
+chat. The independent file picker reads selected manifests in the iframe.
+It matches technology tags locally. Neither files nor dependency lists go to
+MCP. Recommendations use metadata overlap and need human review.
+The dashboard embeds only the current endpoint's accessible IDs, categories
+and technology tags. What's new reads the matching version's New skills
+section from the release checkout at build time.
+
+Favorites and named stacks use browser local storage where permitted. The
+library contains names and IDs, never goals, prompts or project files.
+It may be isolated between hosts or views. If storage is blocked, the UI
+reports that changes are temporary. Loading a saved stack requires all IDs
+to be available again. Rebuild the manifest against the current catalog.
 
 ### Transport and storage
 

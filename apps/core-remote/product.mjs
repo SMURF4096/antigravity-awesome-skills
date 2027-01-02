@@ -98,6 +98,24 @@ export const productTools = [...core.TOOL_DEFINITIONS, compare].map((tool) => {
   };
 });
 
+const dashboard = {
+  uri: "ui://aas-core/dashboard.html",
+  name: "AAS Core",
+  mimeType: "text/html;profile=mcp-app",
+};
+const launch = {
+  name: "open_aas_core",
+  title: dashboard.name,
+  description: "Browse the AAS catalog, compare skills and prepare a stack.",
+  inputSchema: { type: "object", properties: {}, additionalProperties: false },
+  annotations: core.TOOL_DEFINITIONS[0].annotations,
+  _meta: {
+    ui: { resourceUri: dashboard.uri, visibility: ["app"] },
+    "openai/ui": { entrypoints: [{ type: "global" }, { type: "thread" }] },
+  },
+};
+productTools.push(launch);
+
 export function withPayload(result, fields) {
   // Keep the decision point visible even when a client clips long guides.
   const payload = {
@@ -378,7 +396,26 @@ export async function productRequest(server, request, catalog, prepareGuides) {
       ),
     );
   }
+  const opening = request.method === "tools/call" && request.params?.name === launch.name;
+  const reading = request.method === "resources/read" && request.params?.uri === dashboard.uri;
+  if (opening || reading) {
+    // Preserve the core envelope, notification and initialized-session checks.
+    const check = await server.handle({ ...request, method: "ping" });
+    if (!check?.result) return check;
+    if (opening) {
+      const args = request.params.arguments;
+      if (args !== undefined && (!args || typeof args !== "object" || Array.isArray(args) || Object.keys(args).length))
+        return server.rpcError(request.id, -32602, "AAS Core takes no arguments");
+      return server.rpcResult(request.id, { content: [{ type: "text", text: "AAS Core" }] });
+    }
+    return server.rpcResult(request.id, { contents: [{
+      uri: dashboard.uri, mimeType: dashboard.mimeType, text: __AAS_DASHBOARD__.replace("CATALOG_DATA", () =>
+        catalog.discoveryCatalog ? __REVIEWED_UI_DATA__ : __FULL_UI_DATA__),
+      _meta: { ui: { csp: { connectDomains: [], resourceDomains: [] } } },
+    }] });
+  }
   const response = await server.handle(request);
+  if (response?.result?.resources) response.result.resources.push(dashboard);
   if (response?.result?.tools) response.result.tools = productTools;
   if (response?.result?.instructions) {
     const original = response.result.instructions.replace(/^Local read-only AAS catalog\. /, "");

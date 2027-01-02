@@ -22,7 +22,21 @@ const strictReadHashes = [
 ];
 
 function assertToolContract(tools, product = false) {
-  assert.equal(tools.length, product ? 10 : 9);
+  assert.equal(tools.length, product ? 11 : 9);
+  if (product) {
+    const launch = tools.at(-1);
+    assert.deepEqual(Object.keys(launch).sort(), ["_meta", "annotations", "description", "inputSchema", "name", "title"]);
+    assert.equal(launch.name, "open_aas_core");
+    assert.equal(launch.title, "AAS Core");
+    assert.equal(launch.description, "Browse the AAS catalog, compare skills and prepare a stack.");
+    assert.deepEqual(launch.annotations, tools[0].annotations);
+    assert.deepEqual(launch.inputSchema, { type: "object", properties: {}, additionalProperties: false });
+    assert.deepEqual(launch._meta, {
+      ui: { resourceUri: "ui://aas-core/dashboard.html", visibility: ["app"] },
+      "openai/ui": { entrypoints: [{ type: "global" }, { type: "thread" }] },
+    });
+    tools = tools.slice(0, -1);
+  }
   const hash = createHash("sha256").update(canonicalJson(tools)).digest("hex");
   const { topicSearch, durableSessions, strictReadIds } = require("./dist/build-receipt.json");
   const hashes = strictReadIds ? strictReadHashes : durableSessions ? topicHashes : topicSearch ? preSnapshotTopicHashes : legacyHashes;

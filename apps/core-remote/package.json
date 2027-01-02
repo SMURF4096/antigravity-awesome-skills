@@ -9,6 +9,8 @@
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.6.3",
+    "@fontsource-variable/outfit": "6.0.1",
+    "@modelcontextprotocol/ext-apps": "2.2.0",
     "esbuild": "0.25.12",
     "wrangler": "4.155.0"
   },

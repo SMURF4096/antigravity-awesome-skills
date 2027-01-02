@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AAS Core</title>
+    <style>
+      APP_STYLE
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        width="38"
+        height="38"
+        alt=""
+        src="data:image/png;base64,MARK_DATA"
+      /><strong>AAS Core</strong> <button id="home">Catalog</button>
+      <nav aria-label="Explore">
+        <button id="discover">Discover</button>
+        <button id="favorites">Favorites</button>
+        <button id="saved">My stacks</button>
+        <button id="news">What’s new</button>
+      </nav>
+      <button id="stack">Stack <b id="count">0</b></button>
+    </header>
+    <main>
+      <section id="catalog">
+        <h1>Find a <em>skill</em></h1>
+        <form id="search">
+          <input
+            type="search"
+            maxlength="256"
+            placeholder="Python, React, accessibility…"
+            aria-label="Search skills"
+            id="query"
+          />
+          <select id="category" aria-label="Category">
+            <option value="">All categories</option>
+          </select>
+          <button class="primary">Search</button>
+        </form>
+        <p id="total" role="status"></p>
+        <div class="grid" id="results"></div>
+        <div class="actions pages">
+          <button id="prev">← Previous</button><button id="next">Next →</button>
+        </div>
+      </section>
+      <section hidden id="detail"></section>
+      <p role="status" id="status">Connecting to AAS Core…</p>
+    </main>
+    <script type="application/json" id="directory">
+      CATALOG_DATA
+    </script>
+    <script>
+      APP_SCRIPT;
+    </script>
+  </body>
+</html>

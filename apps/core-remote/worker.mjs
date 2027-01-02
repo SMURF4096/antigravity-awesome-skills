@@ -767,7 +767,7 @@ export default {
       }
       return json({
         service: "AAS Core",
-        version: "0.1.11",
+        version: "0.1.12",
         quotaEnabledAt: config?.enableAt ?? null,
         ...(probe !== null && { quotaReachable: true }),
         runtimeDigest: "__AAS_RUNTIME_SHA256__",

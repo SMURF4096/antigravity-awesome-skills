@@ -53,7 +53,7 @@ function compareVersions(left, right) {
 
 assert.match(receipt.runtimeDigest, /^[0-9a-f]{64}$/);
 function matchesCandidate(result, enableAt = null) {
-  return result.version === "0.1.11" &&
+  return result.version === "0.1.12" &&
     (result.quotaEnabledAt ?? null) === enableAt &&
     result.runtimeDigest === receipt.runtimeDigest &&
     result.catalogVersion === receipt.version &&

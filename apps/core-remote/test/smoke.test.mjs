@@ -145,7 +145,7 @@ test("health reports the hosted Worker version", async () => {
   const response = await worker.fetch(new Request("https://test/health"), env);
   assert.equal(response.status, 200);
   const health = await response.json();
-  assert.equal(health.version, "0.1.11");
+  assert.equal(health.version, "0.1.12");
   const receipt = JSON.parse(fs.readFileSync(new URL("../dist/build-receipt.json", import.meta.url)));
   assert.match(health.runtimeDigest, /^[0-9a-f]{64}$/);
   assert.equal(health.runtimeDigest, receipt.runtimeDigest);
@@ -183,6 +183,22 @@ test("hosted topic pages match the verified local catalog on each endpoint", { s
     assert.match(initialized.instructions, /multiword label.*"all".*distinctive tool.*"any"/);
     await invoke("notifications/initialized", {}, true);
     contract.assertToolContract((await invoke("tools/list", {})).tools, endpoint !== "/mcp/v1");
+    const { resources } = await invoke("resources/list", {});
+    if (endpoint === "/mcp/v1") assert.deepEqual(resources, []);
+    else {
+      const [{ uri, mimeType }] = resources;
+      assert.equal(uri, "ui://aas-core/dashboard.html");
+      assert.equal(mimeType, "text/html;profile=mcp-app");
+      const { contents: [app] } = await invoke("resources/read", { uri });
+      assert.equal(app.mimeType, mimeType);
+      const logo = fs.readFileSync(new URL("../plugin/assets/aas-logo.png", import.meta.url)).toString("base64");
+      assert.ok(app.text.includes('src="data:image/png;base64,' + logo + '"'));
+      assert.ok(Buffer.byteLength(app.text) < 1024 * 1024);
+      assert.match(app.text, /<title>AAS Core<\/title>/);
+      assert.doesNotMatch(app.text, /APP_SCRIPT|FONT_DATA|<script src=/);
+      const launch = await invoke("tools/call", { name: "open_aas_core", arguments: {} });
+      assert.equal(launch.content[0].text, "AAS Core");
+    }
     const route = { "/mcp": "R", "/mcp/full": "F", "/mcp/v1": "L" }[endpoint];
     const countReads = () => endpointEnv.GUARD.get("quota").sql.exec(
       "SELECT coalesce(sum(calls),0) AS n FROM daily_tools WHERE tool='get_skill' AND outcome='success' AND code=?",
@@ -830,7 +846,7 @@ test("existing SQL sessions remain readable and expire in the original layout", 
   context.storage.kv.delete("session");
   assert.equal((await send("notifications/initialized")).status, 202);
   assert.equal((await send("tools/list", "full")).status, 404);
-  assert.equal((await (await send("tools/list")).json()).result.tools.length, 10);
+  assert.equal((await (await send("tools/list")).json()).result.tools.length, 11);
   assert.equal(actor().readSnapshot().count, 3);
   assert.equal(context.storage.kv.get("session"), undefined);
   now = context.alarmAt;
@@ -1308,6 +1324,13 @@ test("modern discovery, listings and normal calls use no session storage", async
   const content = successfulPayload(await lookup("get_skill", { id: "python-pro", includeContent: true }));
   const main = successfulPayload(await lookup("read_skill_file", { id: "python-pro", path: "SKILL.md" }));
   assert.equal(main.text, content.untrustedContent.text);
+  const dashboard = await modern("resources/read", { uri: "ui://aas-core/dashboard.html" }, options);
+  assert.equal(dashboard.data.result.cacheScope, "private");
+  assert.deepEqual(dashboard.data.result.contents[0]._meta.ui.csp, { connectDomains: [], resourceDomains: [] });
+  const launched = await modern("tools/call", { name: "open_aas_core", arguments: {} }, options);
+  assert.equal(launched.data.result.content[0].text, "AAS Core");
+  const invalid = await modern("tools/call", { name: "open_aas_core", arguments: { query: "x" } }, options);
+  assert.equal(invalid.data.error.code, -32602);
   const resource = await modern("resources/read", { uri: "aas://skills/python-pro" }, options);
   assert.equal(resource.data.result.cacheScope, "private");
   assert.equal(resource.data.result.ttlMs, 0);

@@ -177,6 +177,8 @@ validatorSource =
   "};\n" +
   validatorSource;
 fs.writeFileSync(path.join(out, "schema-validator.cjs"), validatorSource);
+const { dashboardData } = require("./dashboard/index.cjs");
+const notes = fs.readFileSync(path.join(root, "CHANGELOG.md"), "utf8");
 esbuild
   .build({
     entryPoints: [path.join(__dirname, "worker.mjs")],
@@ -189,7 +191,12 @@ esbuild
     platform: "node",
     target: "es2022",
     external: ["node:*", "cloudflare:workers", path.join(out, "catalog.bin"), path.join(out, "topics.bin")],
-    define: { __dirname: JSON.stringify("/aas/tools/lib/aas-v1") },
+    define: {
+      __AAS_DASHBOARD__: JSON.stringify(require("./dashboard/build.cjs")()),
+      __REVIEWED_UI_DATA__: JSON.stringify(dashboardData(catalog, notes, enabled)),
+      __FULL_UI_DATA__: JSON.stringify(dashboardData(catalog, notes)),
+      __dirname: JSON.stringify("/aas/tools/lib/aas-v1"),
+    },
     plugins: [
       {
         name: "portable-core",
